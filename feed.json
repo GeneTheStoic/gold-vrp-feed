@@ -1,13 +1,13 @@
 {
   "symbol": "GLD",
   "spot": 333.99,
-  "iv_atm": 0.210311,
-  "iv_30d": 0.253752,
+  "iv_atm": 0.223109,
+  "iv_30d": 0.257862,
   "iv_30d_interpolated": true,
   "rv_30d_gld": 0.304164,
-  "vrp_reference": -0.050412,
+  "vrp_reference": -0.046302,
   "expiry": "2026-12-28",
-  "days_to_expiry": 9,
-  "updated_utc": "2026-12-19T21:58:49Z",
+  "days_to_expiry": 8,
+  "updated_utc": "2026-12-20T00:42:46Z",
   "source": "option chain, implied volatility solved from market prices"
 }
